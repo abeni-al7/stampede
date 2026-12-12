@@ -25,14 +25,11 @@
   --retry-ink: #b54a05;
   --retry-wash: #fde3cf;
   --served: #11804a;
-  --served-ink: #0d6a3d;
   --wait: #c9d0d8;
-  --wait-2: #a9b3be;
   --capacity: #14181d;
 
   --fault: #fff0a8;
   --fault-edge: #e8b400;
-  --fault-ink: #5c4600;
 
   --stuck: #b3261e;
   --stuck-wash: #fbe4e2;
@@ -42,14 +39,12 @@
   --focus: #2f6fdb;
 
   --font: 'Overpass Variable', 'Overpass', system-ui, sans-serif;
-  --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
 
   --text--2: 0.75rem;
   --text--1: 0.8125rem;
   --text-0: 0.9375rem;
   --text-1: 1.125rem;
   --text-2: 1.5rem;
-  --text-3: 2rem;
 
   --s-1: 4px;
   --s-2: 8px;

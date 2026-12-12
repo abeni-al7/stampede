@@ -766,7 +766,7 @@ h1 {
 
 .plate-stuck {
   background: var(--stuck);
-  color: #fff;
+  color: var(--on-navy);
 }
 
 .plate-recovered {
@@ -776,7 +776,7 @@ h1 {
 
 .plate-steady {
   background: var(--steady);
-  color: #fff;
+  color: var(--on-navy);
 }
 
 .plate-pending {
@@ -889,7 +889,7 @@ h1 {
   padding: 0;
   border: 0;
   background: none;
-  font-weight: 750;
+  font-weight: 800;
   text-align: left;
 }
 

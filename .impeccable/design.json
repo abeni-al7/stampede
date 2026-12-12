@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T14:58:39+00:00",
+  "title": "Design System: Stampede",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Signage Navy",
+        "tonalRamp": [
+          "#040b19",
+          "#18253a",
+          "#30435f",
+          "#4b6286",
+          "#6b84a9",
+          "#91a6c7",
+          "#b8cae6",
+          "#e1f0ff"
+        ]
+      },
+      "navy-2": {
+        "role": "primary",
+        "displayName": "Raised Navy",
+        "tonalRamp": [
+          "#030b1c",
+          "#15253e",
+          "#2d4264",
+          "#47628c",
+          "#6783b0",
+          "#8da6cd",
+          "#b5cbec",
+          "#dff0ff"
+        ]
+      },
+      "navy-3": {
+        "role": "primary",
+        "displayName": "Lit Navy",
+        "tonalRamp": [
+          "#010a1e",
+          "#122541",
+          "#294268",
+          "#416292",
+          "#6284b6",
+          "#89a7d3",
+          "#b2cbf0",
+          "#dcf0ff"
+        ]
+      },
+      "navy-line": {
+        "role": "primary",
+        "displayName": "Navy Rule",
+        "tonalRamp": [
+          "#030a1d",
+          "#16253f",
+          "#2e4265",
+          "#47618e",
+          "#6883b2",
+          "#8ea6d0",
+          "#b6caed",
+          "#dfefff"
+        ]
+      },
+      "on-navy": {
+        "role": "primary",
+        "displayName": "On Navy",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "on-navy-2": {
+        "role": "primary",
+        "displayName": "Muted On Navy",
+        "tonalRamp": [
+          "#080b11",
+          "#20252e",
+          "#3b434e",
+          "#586270",
+          "#798392",
+          "#9da6b3",
+          "#c2cad5",
+          "#e9eff8"
+        ]
+      },
+      "retry": {
+        "role": "secondary",
+        "displayName": "Turnstile Orange",
+        "tonalRamp": [
+          "#250000",
+          "#4d0300",
+          "#791c00",
+          "#a83500",
+          "#cf5a14",
+          "#ec8656",
+          "#ffb18a",
+          "#ffddbe"
+        ]
+      },
+      "retry-ink": {
+        "role": "secondary",
+        "displayName": "Turnstile Ink",
+        "tonalRamp": [
+          "#220000",
+          "#480c00",
+          "#732500",
+          "#a03f00",
+          "#c66230",
+          "#e38b64",
+          "#ffb594",
+          "#ffdfc5"
+        ]
+      },
+      "retry-wash": {
+        "role": "secondary",
+        "displayName": "Retry Wash",
+        "tonalRamp": [
+          "#110904",
+          "#2e2219",
+          "#4e3e32",
+          "#715d4d",
+          "#937e6d",
+          "#b4a192",
+          "#d6c6b9",
+          "#f9ece2"
+        ]
+      },
+      "fault": {
+        "role": "tertiary",
+        "displayName": "Steward Yellow",
+        "tonalRamp": [
+          "#100b00",
+          "#2d2500",
+          "#4c420b",
+          "#6e6120",
+          "#908344",
+          "#b1a671",
+          "#d3ca9f",
+          "#f6efcd"
+        ]
+      },
+      "fault-edge": {
+        "role": "tertiary",
+        "displayName": "Steward Edge",
+        "tonalRamp": [
+          "#190600",
+          "#3a1e00",
+          "#5e3a00",
+          "#855800",
+          "#a87a00",
+          "#c79f37",
+          "#e6c578",
+          "#ffecb1"
+        ]
+      },
+      "first": {
+        "role": "data",
+        "displayName": "Slate First Tries",
+        "tonalRamp": [
+          "#060c13",
+          "#1d2630",
+          "#374351",
+          "#546375",
+          "#748497",
+          "#99a6b7",
+          "#bfcad9",
+          "#e6effb"
+        ]
+      },
+      "first-2": {
+        "role": "data",
+        "displayName": "Deep Slate",
+        "tonalRamp": [
+          "#060b14",
+          "#1c2632",
+          "#364354",
+          "#526378",
+          "#73849b",
+          "#97a6bb",
+          "#becadb",
+          "#e5effd"
+        ]
+      },
+      "served": {
+        "role": "data",
+        "displayName": "Served Green",
+        "tonalRamp": [
+          "#001202",
+          "#003012",
+          "#00502a",
+          "#107443",
+          "#3e9763",
+          "#70b78a",
+          "#a0d9b3",
+          "#cffbdd"
+        ]
+      },
+      "steady": {
+        "role": "data",
+        "displayName": "Steady Green",
+        "tonalRamp": [
+          "#001202",
+          "#003012",
+          "#00502a",
+          "#107443",
+          "#3e9763",
+          "#70b78a",
+          "#a0d9b3",
+          "#cffbdd"
+        ]
+      },
+      "wait": {
+        "role": "data",
+        "displayName": "Queue Grey",
+        "tonalRamp": [
+          "#090b0e",
+          "#222529",
+          "#3e4248",
+          "#5c6268",
+          "#7d838a",
+          "#a0a6ac",
+          "#c5cacf",
+          "#ebeff3"
+        ]
+      },
+      "capacity": {
+        "role": "data",
+        "displayName": "Capacity Black",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232529",
+          "#3f4247",
+          "#5d6267",
+          "#7e8389",
+          "#a1a5ab",
+          "#c6c9ce",
+          "#eceff2"
+        ]
+      },
+      "stuck": {
+        "role": "data",
+        "displayName": "Stuck Red",
+        "tonalRamp": [
+          "#260000",
+          "#4f0000",
+          "#7c130e",
+          "#ab2c23",
+          "#d35245",
+          "#f08072",
+          "#ffad9f",
+          "#ffd9cd"
+        ]
+      },
+      "stuck-wash": {
+        "role": "data",
+        "displayName": "Stuck Wash",
+        "tonalRamp": [
+          "#100909",
+          "#2d2221",
+          "#4c3e3d",
+          "#6e5c5b",
+          "#907d7c",
+          "#b1a09f",
+          "#d4c5c4",
+          "#f7ebea"
+        ]
+      },
+      "board": {
+        "role": "neutral",
+        "displayName": "Board White",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "board-2": {
+        "role": "neutral",
+        "displayName": "Board Tint",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#414244",
+          "#606164",
+          "#818285",
+          "#a4a5a7",
+          "#c8c9cb",
+          "#edeef0"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Sector Rule",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#404245",
+          "#5e6165",
+          "#7f8387",
+          "#a2a5a9",
+          "#c7c9cc",
+          "#edeff1"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Field Rule",
+        "tonalRamp": [
+          "#090b0e",
+          "#22252a",
+          "#3e4248",
+          "#5c6269",
+          "#7d838b",
+          "#a0a6ac",
+          "#c5cacf",
+          "#ebeff3"
+        ]
+      },
+      "rule-3": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "tonalRamp": [
+          "#080b10",
+          "#20262c",
+          "#3b434c",
+          "#59626d",
+          "#79838f",
+          "#9da6b0",
+          "#c3cad3",
+          "#e9eff6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232529",
+          "#3f4247",
+          "#5d6267",
+          "#7e8389",
+          "#a1a5ab",
+          "#c6c9ce",
+          "#eceff2"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "tonalRamp": [
+          "#080c10",
+          "#20262c",
+          "#3b434b",
+          "#59626d",
+          "#79848f",
+          "#9da6b0",
+          "#c2cad3",
+          "#e9eff6"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "tonalRamp": [
+          "#070c10",
+          "#1f262d",
+          "#3a434c",
+          "#57636e",
+          "#788490",
+          "#9ca6b1",
+          "#c2cad4",
+          "#e8eff7"
+        ]
+      },
+      "select": {
+        "role": "neutral",
+        "displayName": "Selection Tint",
+        "tonalRamp": [
+          "#090b0e",
+          "#222529",
+          "#3f4248",
+          "#5d6269",
+          "#7e838a",
+          "#a1a5ac",
+          "#c6c9cf",
+          "#eceff3"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Focus Blue",
+        "tonalRamp": [
+          "#00052f",
+          "#001f5b",
+          "#0d3c8a",
+          "#215bbd",
+          "#437fe4",
+          "#71a5fc",
+          "#9ecaff",
+          "#cdf0ff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Scenario name in the header band, one per page."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Block and inspector headings, brand name."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Counter values, board numbers, crush panel names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base text; descriptions capped at 70 to 80ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, rail headings, buttons, plates, tags, legend. Weights 600 to 800."
+      },
+      "counter-label": {
+        "displayName": "Counter Label",
+        "purpose": "Labels above counter values; board column heads at 700."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-pop",
+        "value": "0 12px 32px rgb(19 41 75 / 0.18), 0 2px 6px rgb(19 41 75 / 0.12)",
+        "purpose": "Inspector drawer only, when it overlays the work column at 1240px and below."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Button background and border changes, chart dimming while a run is busy."
+      },
+      {
+        "name": "dur",
+        "value": "160ms",
+        "purpose": "Duration for all state transitions; reduced motion cuts it to 0.01ms."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "drawer",
+        "value": "1240px"
+      },
+      {
+        "name": "stack",
+        "value": "860px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Default Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Outlined action on the white board, such as Download CSV.",
+      "html": "<button class=\"ds-btn\">Download CSV</button>",
+      "css": ".ds-btn { font-family: var(--font); font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; gap: var(--s-2); min-height: 40px; padding: 0 var(--s-4); border: 1px solid var(--rule-3); border-radius: var(--radius); background: var(--board); color: var(--ink); font-weight: 700; font-size: var(--text--1); cursor: pointer; transition: background-color var(--dur) var(--ease-out), border-color var(--dur) var(--ease-out); } .ds-btn:hover { background: var(--board-2); } .ds-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; } .ds-btn:disabled { opacity: 0.55; cursor: not-allowed; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Navy plate button for the main action in the inspector.",
+      "html": "<button class=\"ds-btn-primary\">Create link</button>",
+      "css": ".ds-btn-primary { font-family: var(--font); font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--s-4); border: 1px solid var(--navy); border-radius: var(--radius); background: var(--navy); color: var(--on-navy); font-weight: 700; font-size: var(--text--1); cursor: pointer; transition: background-color var(--dur) var(--ease-out); } .ds-btn-primary:hover { background: var(--navy-3); } .ds-btn-primary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }"
+    },
+    {
+      "name": "Rail Button",
+      "kind": "button",
+      "refersTo": "button-on-navy",
+      "description": "Left-aligned icon button on the navy rail (Share a link, Explain with Gemini).",
+      "html": "<div class=\"ds-rail-demo\"><button class=\"ds-btn-navy\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/></svg>Share a link</button></div>",
+      "css": ".ds-rail-demo { background: var(--navy); padding: var(--s-4); } .ds-btn-navy { font-family: var(--font); font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; justify-content: flex-start; gap: var(--s-2); min-height: 40px; padding: 0 var(--s-4); border: 1px solid var(--navy-line); border-radius: var(--radius); background: var(--navy-2); color: var(--on-navy); font-weight: 700; font-size: var(--text--1); cursor: pointer; transition: background-color var(--dur) var(--ease-out); } .ds-btn-navy:hover { background: var(--navy-3); } .ds-btn-navy:focus-visible { outline: 2px solid var(--on-navy); outline-offset: 2px; }"
+    },
+    {
+      "name": "Verdict Plates",
+      "kind": "chip",
+      "refersTo": "plate-recovered",
+      "description": "Enamel-sign verdicts that lead every crush panel and board row.",
+      "html": "<div class=\"ds-plates\"><span class=\"ds-plate ds-plate-stuck\">Stuck</span><span class=\"ds-plate ds-plate-recovered\">Back 31 s after the fault</span><span class=\"ds-plate ds-plate-steady\">Never overloaded</span><span class=\"ds-plate ds-plate-pending\">Simulating</span></div>",
+      "css": ".ds-plates { display: flex; flex-wrap: wrap; gap: var(--s-2); } .ds-plate { font-family: var(--font); font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; height: 26px; padding: 2px var(--s-2) 0; border-radius: var(--radius); font-size: var(--text--1); font-weight: 800; white-space: nowrap; } .ds-plate-stuck { background: var(--stuck); color: var(--on-navy); } .ds-plate-recovered { background: var(--navy); color: var(--on-navy); } .ds-plate-steady { background: var(--steady); color: var(--on-navy); } .ds-plate-pending { border: 1px dashed var(--rule-3); color: var(--ink-3); }"
+    },
+    {
+      "name": "Slider Field",
+      "kind": "input",
+      "refersTo": "field-box",
+      "description": "Range slider paired with a numeric field box and unit, as used for every rail and inspector setting.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Service time</span><span class=\"ds-field-row\"><input type=\"range\" min=\"5\" max=\"200\" value=\"40\"><span class=\"ds-field-box\"><input value=\"40\" aria-label=\"Service time\"><span class=\"ds-unit\">ms</span></span></span></label>",
+      "css": ".ds-field { font-family: var(--font); font-variant-numeric: tabular-nums; display: flex; flex-direction: column; gap: var(--s-1); color: var(--ink); } .ds-field-label { font-size: var(--text--1); font-weight: 600; } .ds-field-row { display: grid; grid-template-columns: minmax(0, 1fr) 96px; align-items: center; gap: var(--s-3); } .ds-field-row input[type=range] { width: 100%; margin: 0; accent-color: var(--retry); } .ds-field-box { display: inline-flex; align-items: center; height: 30px; border: 1px solid var(--rule-2); border-radius: var(--radius); background: var(--board); } .ds-field-box:focus-within { outline: 2px solid var(--focus); outline-offset: 1px; } .ds-field-box input { flex: 1; min-width: 0; width: 100%; height: 100%; padding: 0 var(--s-2); border: 0; background: none; font: inherit; text-align: right; font-weight: 700; outline: none; } .ds-unit { padding-right: var(--s-2); font-size: var(--text--1); color: var(--ink-3); }"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "input",
+      "refersTo": "segmented-on",
+      "description": "Two-way choice such as queue order; the pressed option fills navy.",
+      "html": "<div class=\"ds-seg\" role=\"group\"><button aria-pressed=\"true\">Oldest first</button><button aria-pressed=\"false\">Newest first</button></div>",
+      "css": ".ds-seg { font-family: var(--font); font-variant-numeric: tabular-nums; display: flex; padding: 3px; gap: 3px; border: 1px solid var(--rule-2); border-radius: var(--radius); max-width: 260px; } .ds-seg button { flex: 1; min-height: 32px; padding: 0 var(--s-2); border: 0; border-radius: 2px; background: none; color: var(--ink); font: inherit; font-size: var(--text--1); font-weight: 650; cursor: pointer; } .ds-seg button[aria-pressed=true] { background: var(--navy); color: var(--on-navy); } .ds-seg button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }"
+    },
+    {
+      "name": "Rail Navigation",
+      "kind": "nav",
+      "refersTo": "rail-select",
+      "description": "The navy rail: brand, scenario select and a load line, then ruled sections.",
+      "html": "<nav class=\"ds-rail\"><div class=\"ds-brand\"><b>Stampede</b><span>Do your retries let it recover?</span></div><section class=\"ds-rail-sec\"><h2>Scenario</h2><select><option>Dependency hiccup</option></select><p class=\"ds-load\">Running at <b>75%</b> of capacity (400 requests/s) before the fault.</p></section></nav>",
+      "css": ".ds-rail { font-family: var(--font); font-variant-numeric: tabular-nums; display: flex; flex-direction: column; gap: var(--s-5); width: 280px; padding: var(--s-5) var(--s-4); background: var(--navy); color: var(--on-navy); } .ds-brand { display: flex; flex-direction: column; } .ds-brand b { font-size: var(--text-1); font-weight: 800; letter-spacing: -0.01em; line-height: 1.1; } .ds-brand span { font-size: var(--text--1); color: var(--on-navy-2); } .ds-rail-sec { display: flex; flex-direction: column; gap: var(--s-2); padding-top: var(--s-4); border-top: 1px solid var(--navy-line); } .ds-rail-sec h2 { margin: 0; font-size: var(--text--1); font-weight: 800; } .ds-rail select { height: 40px; padding: 0 var(--s-3); background: var(--navy-2); color: var(--on-navy); border: 1px solid var(--navy-line); border-radius: var(--radius); font: inherit; font-weight: 650; } .ds-rail select:focus-visible { outline: 2px solid var(--on-navy); outline-offset: 2px; } .ds-load { margin: 0; font-size: var(--text--1); color: var(--on-navy-2); } .ds-load b { color: var(--on-navy); }"
+    },
+    {
+      "name": "Counter Strip",
+      "kind": "card",
+      "refersTo": "",
+      "description": "Three fixed counter cells under each crush panel head.",
+      "html": "<dl class=\"ds-counts\"><div><dt>Served</dt><dd>16.8%</dd></div><div><dt>Tries per request</dt><dd>3.46×</dd></div><div><dt>Wasted work</dt><dd>85.7%</dd></div></dl>",
+      "css": ".ds-counts { font-family: var(--font); font-variant-numeric: tabular-nums; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; border: 1px solid var(--rule); border-radius: var(--radius); color: var(--ink); max-width: 380px; } .ds-counts > div { padding: 4px var(--s-2) 3px; } .ds-counts > div + div { border-left: 1px solid var(--rule); } .ds-counts dt { font-size: var(--text--2); color: var(--ink-3); white-space: nowrap; } .ds-counts dd { margin: 0; font-weight: 800; font-size: var(--text-0); line-height: 1.3; }"
+    },
+    {
+      "name": "Crush Panel Chart",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Signature chart: fault band, first tries solid, retries hatched, capacity step, one served line, waiting crowd below.",
+      "html": "<svg class=\"ds-crush\" width=\"360\" height=\"150\" viewBox=\"0 0 360 150\"><defs><pattern id=\"ds-hatch\" width=\"5\" height=\"5\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><rect width=\"5\" height=\"5\" fill=\"var(--retry-wash)\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"5\" stroke=\"var(--retry)\" stroke-width=\"2.4\"/></pattern></defs><rect class=\"fault\" x=\"60\" y=\"0\" width=\"40\" height=\"140\"/><path fill=\"url(#ds-hatch)\" d=\"M60 90 L60 20 L360 14 L360 90 Z\"/><rect class=\"first\" x=\"0\" y=\"90\" width=\"360\" height=\"20\"/><path class=\"capacity\" d=\"M0 85 H60 V105 H100 V85 H360\"/><path class=\"served\" d=\"M0 88 H60 V110 H360\"/><path class=\"waiting\" d=\"M0 140 L60 140 L80 125 L360 118 L360 140 Z\"/><line class=\"baseline\" x1=\"0\" x2=\"360\" y1=\"140\" y2=\"140\"/></svg>",
+      "css": ".ds-crush { display: block; border-top: 2px solid var(--ink); padding-top: var(--s-3); } .ds-crush .fault { fill: var(--fault); } .ds-crush .first { fill: var(--first); } .ds-crush .capacity { fill: none; stroke: var(--capacity); stroke-width: 1.75; } .ds-crush .served { fill: none; stroke: var(--served); stroke-width: 2.25; stroke-linejoin: round; } .ds-crush .waiting { fill: var(--wait); } .ds-crush .baseline { stroke: var(--rule-3); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Ingress Board",
+    "overview": "Stampede is drawn as the signage of a stadium on match day. The ground is a bright white board divided by light grey sector rules. Signage navy owns the structural plates: the left rail, the header band, the board's column heads and the verdict plates that say whether a policy came back. Figures sit in near-black inside fixed counter cells, set in Overpass, the road and stadium signage face, with tabular figures everywhere so nothing shifts while a run finishes.\n\nColour is reserved for the story the simulation tells. Steward yellow marks the fault window and nothing else. Turnstile orange, always hatched, is the second crowd of retries piling onto the first. First attempts are solid slate, the crowd waiting in the queue is a pale grey area, and answers served are one green line. The interface is dense, flat and printed rather than lit: plates and rules, never floating cards or glows.\n\nThe build differs from its direction contract in one place: each crush panel carries two lines, the green served line and a near-black capacity step (\"What the service can take\"). The capacity step is part of the shipped system and is recorded here.",
+    "keyCharacteristics": [
+      "White board ground, navy plates, near-black ink; flat throughout.",
+      "One typeface (Overpass) at heavy weights, tabular figures on every element.",
+      "Enamel-sign corners (3px) on every bordered control and plate.",
+      "Data colours map one-to-one to simulation roles and never decorate chrome.",
+      "Every colour-coded fact also carries a word, a pattern or a label."
+    ],
+    "rules": [
+      {
+        "name": "The Steward Rule",
+        "body": "Yellow marks the fault window and nothing else. No highlights, warnings or badges in yellow.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hatched Retry Rule",
+        "body": "Retries are drawn as orange diagonal hatching over a pale orange wash, never as flat orange, so first tries and retries are distinguishable without colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Plate Rule",
+        "body": "Navy is structural. It fills the rail, the header band, column heads and the Recovered plate; it is not used as a decorative accent on the white board.",
+        "section": "colors"
+      },
+      {
+        "name": "The Split-Flap Rule",
+        "body": "Every figure is tabular and lives in a fixed-width cell (board columns 44px, 128px and 74px; counters in equal thirds), so columns never shift as values arrive.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Labels and headings are sentence case at normal tracking. Hierarchy comes from weight and size, not from capitals or letter-spacing.",
+        "section": "typography"
+      },
+      {
+        "name": "The Rule Weight Rule",
+        "body": "Separation is drawn with rules, not shadows. A shadow appears only on a surface that overlays content.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use Steward Yellow (fault) for the fault window only.",
+      "Do draw retries as the orange diagonal hatch over Retry Wash, never as flat orange.",
+      "Do keep every figure tabular and in a fixed-width cell.",
+      "Do put verdicts on plates with words (\"Stuck\", \"Back 31 s after the fault\"), not colour alone.",
+      "Do use 3px corners on plates, fields and buttons, and 2px only for elements nested inside them.",
+      "Do separate regions with rules (1px, 2px, 4px) and keep surfaces flat."
+    ],
+    "donts": [
+      "Don't introduce a second typeface or a monospace face for figures; Overpass with tabular numerals covers them.",
+      "Don't place shadows on panels, plates or buttons; the drawer shadow is for the overlaying inspector alone.",
+      "Don't add another line to a crush panel beyond the served line and the capacity step; everything else is filled shape.",
+      "Don't use navy as a decorative accent on the white board outside plates, column heads and pressed states.",
+      "Don't set labels in uppercase with letter-spacing."
+    ]
+  }
+}
