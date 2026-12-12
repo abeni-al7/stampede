@@ -1,16 +1,24 @@
 import { describe, expect, it } from 'vitest'
 import { baseScenario, score, simulate } from '@stampede/core'
 import { buildPrompt, citations, policyText } from '../src/lib/explain.ts'
-import { ms, pct, secs, times } from '../src/lib/format.ts'
-import { capacityAt, clock, tickStep } from '../src/components/CrushPanel.tsx'
+import { clock, ms, pct, secs, times } from '../src/lib/format.ts'
+import { capacityAt, tickStep } from '../src/components/CrushPanel.tsx'
+
+const sp = (x: string) => x.replace(/\u00a0/g, ' ')
 
 describe('format', () => {
+  it('keeps units on the same line as their figures', () => {
+    expect(secs(31)).toBe('31\u00a0s')
+    expect(ms(20)).not.toContain(' ')
+  })
+
   it('prints figures with units', () => {
-    expect(secs(31)).toBe('31 s')
-    expect(secs(150)).toBe('2 min 30 s')
-    expect(secs(120)).toBe('2 min')
-    expect(ms(999.4)).toBe('999 ms')
-    expect(ms(2030)).toBe('2.03 s')
+    expect(sp(secs(31))).toBe('31 s')
+    expect(clock(150)).toBe('2:30')
+    expect(sp(secs(150))).toBe('2 min 30 s')
+    expect(sp(secs(120))).toBe('2 min')
+    expect(sp(ms(999.4))).toBe('999 ms')
+    expect(sp(ms(2030))).toBe('2.03 s')
     expect(pct(0.728)).toBe('72.8%')
     expect(times(3.456)).toBe('3.46×')
     expect(clock(90)).toBe('1:30')

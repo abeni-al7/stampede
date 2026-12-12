@@ -205,6 +205,15 @@ export function App() {
           </p>
         </section>
 
+        <div className="rail-actions">
+          <button type="button" className="button on-navy" onClick={() => setPanel({ kind: 'share' })}>
+            <Link2 size={16} aria-hidden="true" /> Share a link
+          </button>
+          <button type="button" className="button on-navy" onClick={() => setPanel({ kind: 'explain' })}>
+            <ScrollText size={16} aria-hidden="true" /> Explain with Gemini
+          </button>
+        </div>
+
         <details className="rail-more" open={!narrow} key={narrow ? 'narrow' : 'wide'}>
           <summary>Service, load and fault</summary>
           <section className="rail-section" aria-labelledby="rail-service">
@@ -263,14 +272,6 @@ export function App() {
           </div>
         </details>
 
-        <div className="rail-actions">
-          <button type="button" className="button on-navy" onClick={() => setPanel({ kind: 'share' })}>
-            <Link2 size={16} aria-hidden="true" /> Share a link
-          </button>
-          <button type="button" className="button on-navy" onClick={() => setPanel({ kind: 'explain' })}>
-            <ScrollText size={16} aria-hidden="true" /> Explain with Gemini
-          </button>
-        </div>
       </aside>
 
       <main className="work">

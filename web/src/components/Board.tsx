@@ -1,5 +1,5 @@
 import type { Policy, Score } from '@stampede/core'
-import { ms, pct, secs, times } from '../lib/format.ts'
+import { clock, ms, pct, times } from '../lib/format.ts'
 import { Verdict } from './Verdict.tsx'
 
 interface Props {
@@ -12,12 +12,12 @@ interface Props {
 /** The ingress board: one row per policy, every figure in a fixed cell. */
 export function Board({ policies, scores, selected, onSelect }: Props) {
   const cells = (s: Score | undefined) => [
-    { label: 'Unhealthy for', text: s ? secs(s.unhealthyS) : '–' },
+    { label: 'Unhealthy', text: s ? clock(s.unhealthyS) : '–' },
     { label: 'Served', text: s ? pct(s.success) : '–' },
-    { label: 'Tries per request', text: s ? times(s.amplification) : '–' },
-    { label: 'Peak in one second', text: s ? times(s.peakAmplification) : '–' },
-    { label: 'Wasted work', text: s ? pct(s.wasted) : '–' },
-    { label: 'Slowest p99', text: s ? ms(s.p99After) : '–' },
+    { label: 'Tries per req.', text: s ? times(s.amplification) : '–' },
+    { label: 'Peak tries', text: s ? times(s.peakAmplification) : '–' },
+    { label: 'Wasted', text: s ? pct(s.wasted) : '–' },
+    { label: 'Worst p99', text: s ? ms(s.p99After) : '–' },
   ]
   return (
     <>

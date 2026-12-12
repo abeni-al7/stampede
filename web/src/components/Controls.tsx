@@ -28,6 +28,9 @@ export function Field({ label, value, min, max, step = 1, unit, zero, onChange }
     <div className="field">
       <div className="field-top">
         <label htmlFor={id}>{label}</label>
+      </div>
+      <div className="field-row">
+        <input id={id} type="range" min={min} max={max} step={step} value={value} onChange={(e) => onChange(Number(e.target.value))} />
         <span className="field-box">
           <input
             aria-label={`${label}${unit ? ` in ${unit}` : ''}`}
@@ -43,7 +46,6 @@ export function Field({ label, value, min, max, step = 1, unit, zero, onChange }
           {unit && <span className="unit">{unit}</span>}
         </span>
       </div>
-      <input id={id} type="range" min={min} max={max} step={step} value={value} onChange={(e) => onChange(Number(e.target.value))} />
     </div>
   )
 }
