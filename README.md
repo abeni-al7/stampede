@@ -29,7 +29,7 @@ These are simulations, and the page labels them as such. The model and its limit
 ## CLI
 
 ```sh
-cd projects/stampede && npm install
+npm install
 node core/src/cli.ts run --builtin hiccup
 node core/src/cli.ts run my-service.json --format json
 node core/src/cli.ts run my-service.json --policy client-default   # exits 1 if it gets stuck
@@ -40,7 +40,6 @@ A scenario file is the same JSON the share link stores (see `baseScenario()` in 
 ## Running locally
 
 ```sh
-cd projects/stampede
 npm install
 npm test                                           # core and web
 (cd server && go test ./... && go run ./cmd/stampede-api)   # share server on :8795, in memory
