@@ -1,4 +1,4 @@
--- Run once as the Neon project owner (docs/adr/0008). The API's role,
+-- Run once as the Neon project owner (docs/adr/0006). The API's role,
 -- stampede_api, has read_write access to tables in public and cannot run DDL.
 create table if not exists sp_scenarios (
   id text primary key,
