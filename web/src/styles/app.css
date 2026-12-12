@@ -616,7 +616,7 @@ h1 {
 
 .crush-head {
   display: flex;
-  align-items: flex-start;
+  align-items: baseline;
   gap: var(--s-3);
   min-width: 0;
 }
@@ -643,6 +643,11 @@ h1 {
 .no {
   color: var(--ink-3);
   font-weight: 700;
+}
+
+.panels.two-up .crush-head {
+  /* Heads in a row reserve two title lines, so paired charts share their axes. */
+  min-height: calc(2 * 1.25em + 8px);
 }
 
 .crush-counts {

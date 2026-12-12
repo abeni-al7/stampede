@@ -19,6 +19,8 @@ STORY: The engineer opens the dependency hiccup, sees six panels on one time axi
 
 FIRST VIEWPORT: Navy rail at left: scenario select with "Simulation" plate, then service, load and fault controls (each slider with a number input), seed. Main column: header band with the scenario name and a one-line description of the fault. Then the crush panels in a grid, two across on desktop: per policy a verdict plate (Stuck, Recovered after 31 s, Never overloaded), the offered-load bars (first attempts solid, retries hatched orange) against the gate capacity line, served answers as a green line, and the crowd waiting (queue) as a grey area beneath. Below the grid the board: policies as rows with fixed counter cells. Selecting a panel opens an inspector at right with that policy's settings and its latency trace.
 
+Adaptation (finish review): at 1440x900 the rail holds scenario, share and explain, then Service and Fault above the fold; Load sits below it. The line under the scenario select already states the load ("Running at 75% of capacity, 400 requests/s").
+
 FORM: Stadium crowd stewarding (ingress board, turnstile counts, gate capacity), candidate 4 of 7; seed:e77a8cd111bca6c8. Signature move: the crush panel, a gate capacity line that drops in the yellow fault window while the offered load stacks above it, retries hatched in orange so the stampede is visible as a second crowd piling on the first.
 Raise from the split-flap board: every counter sits in a fixed cell; columns never shift while a run finishes.
 Raise from the Saul Bass title sequence: one line carries the meaning on a flat field; the served line is the only line in each panel, everything else is filled shape.

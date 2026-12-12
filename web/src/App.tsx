@@ -232,6 +232,15 @@ export function App() {
             <Field label="Queue limit" value={scenario.service.queueLimit} min={0} max={5000} step={50} zero="none" onChange={(v) => update((s) => ((s.service.queueLimit = v), s))} />
             <Field label="Drop requests waiting over" value={scenario.service.shedAfterMs} min={0} max={5000} step={50} unit="ms" zero="off" onChange={(v) => update((s) => ((s.service.shedAfterMs = v), s))} />
           </section>
+          <section className="rail-section" aria-labelledby="rail-fault">
+            <h2 id="rail-fault">
+              <span className="fault-key" aria-hidden="true" /> Fault
+            </h2>
+            <Field label="Starts at" value={f.startS} min={0} max={n - 10} unit="s" onChange={(v) => update((s) => ((s.fault.startS = v), (s.fault.durationS = Math.min(s.fault.durationS, n - v)), s))} />
+            <Field label="Lasts" value={f.durationS} min={0} max={n - f.startS} unit="s" onChange={(v) => update((s) => ((s.fault.durationS = v), s))} />
+            <Field label="Slower by" value={f.slowdown} min={1} max={10} step={0.5} unit="×" onChange={(v) => update((s) => ((s.fault.slowdown = v), s))} />
+            <Field label="Workers lost" value={Math.round(f.lostWorkers * 100)} min={0} max={90} unit="%" onChange={(v) => update((s) => ((s.fault.lostWorkers = v / 100), s))} />
+          </section>
           <section className="rail-section" aria-labelledby="rail-load">
             <h2 id="rail-load">Load</h2>
             <Field label="Users" value={scenario.load.rps} min={10} max={2000} step={10} unit="req/s" onChange={(v) => update((s) => ((s.load.rps = v), s))} />
@@ -252,15 +261,6 @@ export function App() {
                 })
               }
             />
-          </section>
-          <section className="rail-section" aria-labelledby="rail-fault">
-            <h2 id="rail-fault">
-              <span className="fault-key" aria-hidden="true" /> Fault
-            </h2>
-            <Field label="Starts at" value={f.startS} min={0} max={n - 10} unit="s" onChange={(v) => update((s) => ((s.fault.startS = v), (s.fault.durationS = Math.min(s.fault.durationS, n - v)), s))} />
-            <Field label="Lasts" value={f.durationS} min={0} max={n - f.startS} unit="s" onChange={(v) => update((s) => ((s.fault.durationS = v), s))} />
-            <Field label="Slower by" value={f.slowdown} min={1} max={10} step={0.5} unit="×" onChange={(v) => update((s) => ((s.fault.slowdown = v), s))} />
-            <Field label="Workers lost" value={Math.round(f.lostWorkers * 100)} min={0} max={90} unit="%" onChange={(v) => update((s) => ((s.fault.lostWorkers = v / 100), s))} />
           </section>
           <div className="seed-row">
             <span>
@@ -304,7 +304,7 @@ export function App() {
           </span>
         </div>
 
-        <div className="panels" ref={workRef} style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))` }}>
+        <div className={`panels${columns === 2 ? ' two-up' : ''}`} ref={workRef} style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))` }}>
           {policies.map((p, i) => (
             <CrushPanel
               key={p.id}
