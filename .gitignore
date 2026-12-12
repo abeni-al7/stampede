@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+server/stampede-server
+.impeccable/hook.cache.json
+.impeccable/config.local.json
