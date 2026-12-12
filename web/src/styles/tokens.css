@@ -1,0 +1,68 @@
+/* Stadium wayfinding signage: white board, navy plates, steward yellow for the
+   fault and nothing else, turnstile orange for retries, one green served line. */
+
+:root {
+  --board: #ffffff;
+  --board-2: #f2f4f7;
+  --rule: #e1e5ea;
+  --rule-2: #c5ccd5;
+  --rule-3: #8c97a4;
+
+  --navy: #13294b;
+  --navy-2: #1b3660;
+  --navy-3: #284a7c;
+  --navy-line: #3b5686;
+  --on-navy: #ffffff;
+  --on-navy-2: #c7d3e5;
+
+  --ink: #14181d;
+  --ink-2: #3a444f;
+  --ink-3: #5c6875;
+
+  --first: #7d8ea3;
+  --first-2: #5f7189;
+  --retry: #df5f0b;
+  --retry-ink: #b54a05;
+  --retry-wash: #fde3cf;
+  --served: #11804a;
+  --served-ink: #0d6a3d;
+  --wait: #c9d0d8;
+  --wait-2: #a9b3be;
+  --capacity: #14181d;
+
+  --fault: #fff0a8;
+  --fault-edge: #e8b400;
+  --fault-ink: #5c4600;
+
+  --stuck: #b3261e;
+  --stuck-wash: #fbe4e2;
+  --steady: #11804a;
+
+  --select: #e8eef7;
+  --focus: #2f6fdb;
+
+  --font: 'Overpass Variable', 'Overpass', system-ui, sans-serif;
+  --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --text--2: 0.75rem;
+  --text--1: 0.8125rem;
+  --text-0: 0.9375rem;
+  --text-1: 1.125rem;
+  --text-2: 1.5rem;
+  --text-3: 2rem;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+
+  --radius: 3px;
+  --rail: 280px;
+  --inspector: 340px;
+  --shadow-pop: 0 12px 32px rgb(19 41 75 / 0.18), 0 2px 6px rgb(19 41 75 / 0.12);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 160ms;
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { baseScenario, BUILTINS, checkScenario, POLICIES, ranked, score, ScenarioError, simulate, type Scenario } from '../src/index.ts'
+import { baseScenario, BUILTINS, checkScenario, checkShared, POLICIES, ranked, score, ScenarioError, simulate, type Scenario } from '../src/index.ts'
 
 const policy = (id: string) => POLICIES.find((p) => p.id === id)!
 const verdictOf = (s: Scenario, id: string) => score(s, simulate(s, policy(id))).verdict
@@ -117,5 +117,22 @@ describe('checkScenario', () => {
         s.load.durationS = 900
       }),
     ).toThrow(/too many attempts/)
+  })
+})
+
+describe('checkShared', () => {
+  it('keeps only known fields', () => {
+    const raw = JSON.parse(JSON.stringify(baseScenario()))
+    raw.extra = '<script>'
+    raw.policies[0].evil = true
+    const s = checkShared(raw) as unknown as Record<string, unknown>
+    expect(s.extra).toBeUndefined()
+    expect((s.policies as Record<string, unknown>[])[0]!.evil).toBeUndefined()
+  })
+
+  it('refuses non-objects', () => {
+    expect(() => checkShared(null)).toThrow(ScenarioError)
+    expect(() => checkShared([1])).toThrow(ScenarioError)
+    expect(() => checkShared('x')).toThrow(ScenarioError)
   })
 })

@@ -124,3 +124,31 @@ export function baseScenario(): Scenario {
     policies: POLICIES.map((p) => ({ ...p })),
   }
 }
+
+/** A shared scenario is the scenario itself; results are recomputed from the seed. */
+export type SharedScenario = Scenario
+
+/**
+ * Checks a scenario from outside (a shared link, a file) and rebuilds it from
+ * known fields only, so nothing else it carried reaches the page.
+ */
+export function checkShared(raw: unknown): Scenario {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) throw new ScenarioError('Not a Stampede scenario.')
+  const s = checkScenario(raw as Scenario)
+  return {
+    v: 1,
+    name: s.name,
+    seed: s.seed,
+    service: {
+      workers: s.service.workers,
+      serviceMs: s.service.serviceMs,
+      spread: s.service.spread,
+      queueLimit: s.service.queueLimit,
+      order: s.service.order,
+      shedAfterMs: s.service.shedAfterMs,
+    },
+    load: { rps: s.load.rps, timeoutMs: s.load.timeoutMs, durationS: s.load.durationS },
+    fault: { startS: s.fault.startS, durationS: s.fault.durationS, slowdown: s.fault.slowdown, lostWorkers: s.fault.lostWorkers },
+    policies: s.policies.map((p) => ({ id: p.id, name: p.name, retries: p.retries, backoff: p.backoff, baseMs: p.baseMs, budget: p.budget, breaker: p.breaker })),
+  }
+}
